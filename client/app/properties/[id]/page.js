@@ -9,7 +9,7 @@ export default async function Page({ params }) {
 
   try {
     const response = await fetch(
-      `http://localhost:5000/api/properties/${id}`,
+      `https://rentease-production-327d42b2.up.railway.app/api/properties/${id}`,
       {
         cache: "no-store",
       }

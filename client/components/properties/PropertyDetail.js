@@ -23,7 +23,7 @@ export default function PropertyDetail({ property }) {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/properties/${property._id}`,
+        `https://rentease-production-327d42b2.up.railway.app/api/properties/${property._id}`,
         {
           method: "DELETE",
         }

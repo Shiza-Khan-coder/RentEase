@@ -82,7 +82,7 @@ export default function PropertiesPage() {
     const fetchProperties = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/properties"
+          "https://rentease-production-327d42b2.up.railway.app/api/properties"
         );
         const data = await response.json();
 
